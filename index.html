@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Nuestro Primer Mes ❤️‍🩹</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:
+      radial-gradient(circle at top, rgba(255,255,255,0.08), transparent 40%),
+      linear-gradient(180deg,#040b16,#0b1f33,#102e44);
+    color:#fff;
+    text-align:center;
+}
+
+#cover{
+    position:fixed;
+    inset:0;
+    background:linear-gradient(180deg,#02060c,#08192b);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+}
+
+#cover h1{font-size:3em;margin-bottom:10px;}
+#cover p{opacity:.8;margin-bottom:40px;}
+
+#openBtn{
+    padding:18px 50px;
+    font-size:1.2em;
+    border-radius:50px;
+    border:none;
+    background:linear-gradient(45deg,#ff758c,#ff7eb3);
+    color:white;
+    cursor:pointer;
+    box-shadow:0 15px 40px rgba(0,0,0,.45);
+    transition:.3s;
+}
+#openBtn:hover{transform:scale(1.1);}
+
+#content{display:none;}
+
+section{
+    padding:100px 20px;
+    animation:fadeIn 1.6s ease;
+}
+
+h1{font-size:2.6em;margin-bottom:25px;}
+h2{font-weight:normal;opacity:.9;}
+
+p{
+    max-width:1000px;
+    margin:35px auto;
+    font-size:1.22em;
+    line-height:2.2;
+}
+
+.heart{font-size:3.8em;margin:30px 0;}
+
+.gallery,.video-gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+    gap:18px;
+    max-width:1050px;
+    margin:auto;
+}
+
+.gallery img,.video-gallery video{
+    width:100%;
+    border-radius:22px;
+    box-shadow:0 18px 45px rgba(0,0,0,.55);
+}
+
+footer{
+    padding:120px 20px;
+    font-size:1.4em;
+    opacity:.95;
+}
+
+@keyframes fadeIn{
+    from{opacity:0;transform:translateY(40px);}
+    to{opacity:1;transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- PORTADA -->
+<div id="cover">
+    <h1>❤️‍🩹</h1>
+    <p>Léelo con calma</p>
+    <button id="openBtn">Ábreme</button>
+</div>
+
+<!-- MUSICA -->
+<audio id="bgMusic" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<div id="content">
+
+<section>
+    <h1>Nuestro primer mes juntos</h1>
+    <div class="heart">❤️‍🩹</div>
+    <h2>No es perfecto, pero es real</h2>
+</section>
+
+<!-- CARTA PRINCIPAL MUY EXTENSA -->
+<section>
+<p>
+No tengo plata, no tengo regalos caros ni cosas materiales con las que impresionarte.
+Lo que sí tengo es esto: intención, tiempo, pensamientos sinceros y un corazón
+que aunque a veces se confunde, te elige.  
+Este primer mes contigo no pasó desapercibido en mi vida.
+Me movió, me sacudió, me hizo pensar, sentir y enfrentar cosas que antes evitaba.
+</p>
+
+<p>
+Desde que estamos juntos he entendido que amar no es solo querer,
+es hacerse responsable de lo que uno provoca en el otro.
+Y en ese aprendizaje, no siempre he estado a la altura.
+He tenido errores, actitudes impulsivas, momentos donde no supe reaccionar
+como tú necesitabas. No porque no me importes, sino porque todavía estoy aprendiendo.
+</p>
+
+<p>
+A veces me cuesta comunicarme.
+A veces me guardo cosas creyendo que así evito problemas,
+cuando en realidad solo construyo silencios que terminan pesando más.
+Y sé que eso te afecta, sé que te hace sentir lejos incluso cuando estoy cerca.
+Eso no es justo para ti, y no quiero seguir repitiéndolo.
+</p>
+
+<p>
+Este mes me enseñó que el amor no siempre se siente ligero.
+A veces duele, a veces incomoda, a veces exige cambios reales.
+Y aun así, yo quiero estar aquí.
+No porque sea fácil, sino porque eres tú.
+</p>
+
+<p>
+No quiero que este primer mes sea solo un número.
+Quiero que sea la base de algo más consciente,
+más cuidado, más honesto.
+Quiero aprender a ser mejor contigo, no perfecto,
+pero sí más presente, más atento, más claro.
+</p>
+</section>
+
+<!-- DISCULPA -->
+<section>
+<h1>Lo siento</h1>
+<p>
+Lo siento por las veces que no supe escucharte como merecías.  
+Lo siento por las veces que reaccioné mal o tarde.  
+Lo siento si te hice sentir insegura, confundida o poco valorada.  
+No fue falta de amor, fue falta de manejo emocional,
+y estoy trabajando en eso.
+</p>
+
+<p>
+No quiero minimizar lo que sentiste.
+Si te dolió, fue real.
+Y si fue real, importa.
+Quiero aprender a validar tus emociones,
+no a defenderme primero.
+</p>
+</section>
+
+<!-- AGRADECIMIENTO -->
+<section>
+<h1>Gracias</h1>
+<p>
+Gracias por tu paciencia.  
+Gracias por sentir tan profundo.  
+Gracias por quedarte incluso cuando no ha sido fácil.  
+Gracias por intentar entenderme,
+por darme espacio para aprender,
+por no rendirte a la primera.
+</p>
+
+<p>
+Este mes contigo me recordó que todavía vale la pena sentir,
+que todavía vale la pena apostar por alguien,
+aunque dé miedo.
+</p>
+</section>
+
+<!-- FUTURO -->
+<section>
+<h1>Lo que quiero construir contigo</h1>
+<p>
+Quiero una relación donde hablemos, no donde callemos.  
+Quiero aprender a cuidarte emocionalmente.  
+Quiero demostrar con hechos lo que siento.  
+Quiero crecer contigo, no a costa tuya.
+</p>
+
+<p>
+No prometo no equivocarme,
+pero sí prometo hacerme cargo.
+No prometo perfección,
+pero sí intención real.
+</p>
+</section>
+
+<section>
+<h1>ALGUNOS DE NUESTROS MOMENTOS</h1>
+
+<div class="gallery">
+<img src="foto1.jpeg">
+<img src="foto2.jpeg">
+<img src="foto3.jpeg">
+<img src="foto4.jpeg">
+<img src="foto5.jpeg">
+<img src="foto6.jpeg">
+<img src="foto7.jpeg">
+</div>
+
+<br><br>
+
+<div class="video-gallery">
+<video src="video1.mp4" autoplay loop muted></video>
+<video src="video2.mp4" autoplay loop muted></video>
+<video src="video3.mp4" autoplay loop muted></video>
+<video src="video4.mp4" autoplay loop muted></video>
+<video src="video5.mp4" autoplay loop muted></video>
+</div>
+</section>
+
+<footer>
+<p>Afuera del planeta, contigo ❤️‍🩹</p>
+</footer>
+
+</div>
+
+<script>
+document.getElementById("openBtn").addEventListener("click",()=>{
+    document.getElementById("cover").style.display="none";
+    document.getElementById("content").style.display="block";
+    const m=document.getElementById("bgMusic");
+    m.volume=0.4;
+    m.play();
+});
+</script>
+
+</body>
+</html>
+
+
+
+
